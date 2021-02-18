@@ -1,8 +1,3 @@
-Welcome to the OpenPMU wiki!
-
-It's the start of great things to come!  😄 
-
-
 What's going on at the moment...
 
 We are organising a series of repos for various tools related to OpenPMU.  These include:
@@ -20,3 +15,7 @@ If you're interested in collaborating in the meantime, say he on [Facebook](www.
 * [GPS Disciplined Analogue to Digital Converter for Phasor Measurement Applications](http://ieeexplore.ieee.org/document/7931698/) (Open Access)
 * [OpenPMU: Open source platform for Synchrophasor applications and research](https://ieeexplore.ieee.org/abstract/document/6039607/)
 * [Synchronous islanded operation of an inverter interfaced renewable rich microgrid using synchrophasors](https://digital-library.theiet.org/content/journals/10.1049/iet-rpg.2017.0406)
+
+**Guide to PMU Technology**
+
+Read the [OpenPMU PMU Fundamentals](www.openpmu.org/pmu-fundamentals) guide to understand what a PMU is.
