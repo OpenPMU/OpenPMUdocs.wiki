@@ -1,5 +1,9 @@
 What's going on at the moment...
 
+**Guide to PMU Technology**
+
+Read the [OpenPMU PMU Fundamentals](www.openpmu.org/pmu-fundamentals) guide to understand what a PMU is.
+
 We are organising a series of repos for various tools related to OpenPMU.  These include:
 
 * **OpenPMU Phasor Estimator:** A Python tool for producing synchrophasors from sampled values.
@@ -16,6 +20,4 @@ If you're interested in collaborating in the meantime, say he on [Facebook](www.
 * [OpenPMU: Open source platform for Synchrophasor applications and research](https://ieeexplore.ieee.org/abstract/document/6039607/)
 * [Synchronous islanded operation of an inverter interfaced renewable rich microgrid using synchrophasors](https://digital-library.theiet.org/content/journals/10.1049/iet-rpg.2017.0406)
 
-**Guide to PMU Technology**
 
-Read the [OpenPMU PMU Fundamentals](www.openpmu.org/pmu-fundamentals) guide to understand what a PMU is.
