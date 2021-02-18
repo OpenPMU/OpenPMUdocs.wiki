@@ -1,9 +1,5 @@
 What's going on at the moment...
 
-**Guide to PMU Technology**
-
-Read the [OpenPMU PMU Fundamentals](www.openpmu.org/pmu-fundamentals) guide to understand what a PMU is.
-
 We are organising a series of repos for various tools related to OpenPMU.  These include:
 
 * **OpenPMU Phasor Estimator:** A Python tool for producing synchrophasors from sampled values.
@@ -13,6 +9,10 @@ We are organising a series of repos for various tools related to OpenPMU.  These
 We'll be making these repos available soon once we have the source code well commented and explained.  In the meantime, [check out our papers](www.openpmu.org/publications).
 
 If you're interested in collaborating in the meantime, say he on [Facebook](www.facebook.com/OpenPMU).
+
+**Guide to PMU Technology**
+
+Read the [OpenPMU PMU Fundamentals](www.openpmu.org/pmu-fundamentals) guide to understand what a PMU is.
 
 **Highlighted papers**
 
