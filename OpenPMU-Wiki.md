@@ -10,7 +10,7 @@ We'll be making these repos available soon once we have the source code well com
 
 If you're interested in collaborating in the meantime, say he on [Facebook](www.facebook.com/OpenPMU).
 
-**Highlighted papers:**
+**Highlighted papers**
 
 * [GPS Disciplined Analogue to Digital Converter for Phasor Measurement Applications](http://ieeexplore.ieee.org/document/7931698/) (Open Access)
 * [OpenPMU: Open source platform for Synchrophasor applications and research](https://ieeexplore.ieee.org/abstract/document/6039607/)
