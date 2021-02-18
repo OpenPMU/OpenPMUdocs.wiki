@@ -11,3 +11,12 @@ We are organising a series of repos for various tools related to OpenPMU.  These
 * **OpenPMU Data SV Plotter:** A Python tool with a GUI for visualising sampled value data from either an ADC or simulation.
 * **OpenPMU Cape Simulator:** Simulator which produces a stream of SV data as you would get from our BeagleBone Black GPS Disciplined ADC system.
 
+We'll be making these repos available soon once we have the source code well commented and explained.  In the meantime, [check out our papers](www.openpmu.org/publications).
+
+If you're interested in collaborating in the meantime, say he on [Facebook](www.facebook.com/OpenPMU).
+
+**Highlighted papers:**
+
+* [GPS Disciplined Analogue to Digital Converter for Phasor Measurement Applications](http://ieeexplore.ieee.org/document/7931698/) (Open Access)
+* [OpenPMU: Open source platform for Synchrophasor applications and research](https://ieeexplore.ieee.org/abstract/document/6039607/)
+* [Synchronous islanded operation of an inverter interfaced renewable rich microgrid using synchrophasors](https://digital-library.theiet.org/content/journals/10.1049/iet-rpg.2017.0406)
