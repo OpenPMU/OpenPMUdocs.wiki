@@ -3,8 +3,9 @@ What's going on at the moment...
 We are organising a series of repos for various tools related to OpenPMU.  These include:
 
 * **[OpenPMU Phasor Estimator](https://github.com/OpenPMU/OpenPMU_Phasor_Estimator):** A Python tool for producing synchrophasors from sampled values.
+* **[OpenPMU XML SV Simulator](https://github.com/OpenPMU/OpenPMU_XML_SV_Simulator):** Simulator which produces a stream of SV data as you would get from our BeagleBone Black GPS Disciplined ADC system.
 * **OpenPMU Data SV Plotter:** A Python tool with a GUI for visualising sampled value data from either an ADC or simulation.
-* **OpenPMU Cape Simulator:** Simulator which produces a stream of SV data as you would get from our BeagleBone Black GPS Disciplined ADC system.
+
 
 We'll be making these repos available soon once we have the source code well commented and explained.  In the meantime, [check out our papers](www.openpmu.org/publications).
 
