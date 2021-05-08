@@ -9,7 +9,7 @@ We are organising a series of repos for various tools related to OpenPMU.  These
 
 We'll be making these repos available soon once we have the source code well commented and explained.  In the meantime, [check out our papers](www.openpmu.org/publications).
 
-If you're interested in collaborating in the meantime, say he on [Facebook](www.facebook.com/OpenPMU).
+If you're interested in collaborating in the meantime, say hi on [Facebook](www.facebook.com/OpenPMU).
 
 **Guide to PMU Technology**
 
