@@ -1,6 +1,7 @@
-What's going on at the moment...
+Welcome to the OpenPMU Wiki.
 
 ![Three modules of OpenPMU](https://github.com/OpenPMU/OpenPMU/blob/master/images/Three%20Modules.PNG)
+*Fig. 1 - The three modules of the OpenPMU system*
 
 We are organising a series of repos for various tools related to OpenPMU.  These include:
 
