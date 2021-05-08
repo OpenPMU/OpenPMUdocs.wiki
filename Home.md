@@ -3,7 +3,7 @@ Welcome to the OpenPMU Wiki.
 ![Three modules of OpenPMU](https://github.com/OpenPMU/OpenPMU/blob/master/images/Three%20Modules.PNG)
 __*Fig. 1 - The three modules of the OpenPMU system*__
 
-OpenPMU is a structured modular system.  Waveform sampled values (SV) are captured in the Data Acquisition module (red) and transported in an [open XML format](https://github.com/OpenPMU/OpenPMU/tree/master/XML_Datagrams) to the Phasor Estimation module (green).  The estimated phasors are transported in an [open XML format](https://github.com/OpenPMU/OpenPMU/tree/master/XML_Datagrams) to the Telecoms module (blue) for onward communication using protocols including IEEE C37.118.2, IEC 61850-90-5 and STTP.
+OpenPMU is a structured modular system.  Waveform **sampled values (SV)** are captured in the Data Acquisition module (red) and transported in an [open XML format](https://github.com/OpenPMU/OpenPMU/tree/master/XML_Datagrams) to the Phasor Estimation module (green).  The **estimated phasors** are transported in an [open XML format](https://github.com/OpenPMU/OpenPMU/tree/master/XML_Datagrams) to the Telecoms module (blue) for **onward communication** using protocols including IEEE C37.118.2, IEC 61850-90-5 and STTP.
 
 The Data Acquisition stage is usually a hardware device measuring real data from a power system.  However, it is also possible to feed OpenPMU with simulated data from either our own [XML SV Simulator](https://github.com/OpenPMU/OpenPMU_XML_SV_Simulator) or from a simulation environment such as DIgSILENT.  The choice is yours!
 
