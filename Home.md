@@ -1,5 +1,7 @@
 What's going on at the moment...
 
+![Three modules of OpenPMU](https://github.com/OpenPMU/OpenPMU/blob/master/images/Three%20Modules.PNG)
+
 We are organising a series of repos for various tools related to OpenPMU.  These include:
 
 * **[OpenPMU Phasor Estimator](https://github.com/OpenPMU/OpenPMU_Phasor_Estimator):** A Python tool for producing synchrophasors from sampled values.
