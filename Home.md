@@ -1,7 +1,7 @@
 Welcome to the OpenPMU Wiki.
 
 ![Three modules of OpenPMU](https://github.com/OpenPMU/OpenPMU/blob/master/images/Three%20Modules.PNG)
-*Fig. 1 - The three modules of the OpenPMU system*
+__*Fig. 1 - The three modules of the OpenPMU system*__
 
 OpenPMU is a structured modular system.  Waveform sampled values (SV) are captured in the Data Acquisition module (red) and transported in an [open format](https://github.com/OpenPMU/OpenPMU/tree/master/XML_Datagrams) to the Phasor Estimation module (green).  The estimated phasors are transported in an [open format](https://github.com/OpenPMU/OpenPMU/tree/master/XML_Datagrams) to the Telecoms module (blue) for onward communication using protocols including IEEE C37.118.2, IEC 61850-90-5 and STTP.
 
