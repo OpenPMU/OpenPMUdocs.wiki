@@ -5,6 +5,12 @@ Welcome to the OpenPMU Wiki.
 
 OpenPMU is a structured modular system.  Waveform sampled values (SV) are captured in the Data Acquisition module (red) and transported in an [open format](https://github.com/OpenPMU/OpenPMU/tree/master/XML_Datagrams) to the Phasor Estimation module (green).  The estimated phasors are transported in an [open format](https://github.com/OpenPMU/OpenPMU/tree/master/XML_Datagrams) to the Telecoms module (blue) for onward communication using protocols including IEEE C37.118.2, IEC 61850-90-5 and STTP.
 
+The Data Acquisition stage is usually a hardware device measuring real data from a power system.  However, it is also possible to feed OpenPMU with simulated data from either our own [XML SV Simulator](https://github.com/OpenPMU/OpenPMU_XML_SV_Simulator) or from a simulation environment such as DIgSILENT.  The choice is yours!
+
+### Repositories
+
+Most of our code is written in Python and has been tested using Python 3.7.
+
 We are organising a series of repos for various tools related to OpenPMU.  These include:
 
 * **[OpenPMU Phasor Estimator](https://github.com/OpenPMU/OpenPMU_Phasor_Estimator):** A Python tool for producing synchrophasors from sampled values.
