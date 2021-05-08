@@ -24,7 +24,7 @@ If you're interested in collaborating, say hi on [Facebook](www.facebook.com/Ope
 
 ### Guide to PMU Technology
 
-Read the [OpenPMU PMU Fundamentals](www.openpmu.org/pmu-fundamentals) guide to understand what a PMU is.
+Read the [OpenPMU PMU Fundamentals](http://www.openpmu.org/pmu-fundamentals) guide to understand what a PMU is.
 
 ### Highlighted papers
 
